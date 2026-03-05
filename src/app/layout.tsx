@@ -22,11 +22,13 @@ const figtree = Figtree({
 export const metadata: Metadata = {
   title: "Nirva Cafe & Restaurant - Best Family Restaurant & Party Hall in Meerut",  description: "Experience premium family dining and celebrate special moments at Nirva Cafe. 4.8★ rated restaurant with party hall, elegant ambiance, and fine dining in Meerut. Book your table today!",  keywords: "best cafe in Meerut, family restaurant Meerut, party hall Meerut, fine dining Meerut, best place for birthday party in Meerut, cafe near me, restaurant reservations",  metadataBase: new URL("https://nirvacafe.com"),
   alternates: {
-    canonical: "https://nirvacafe.com"},
+    canonical: "https://nirvacafe.com"
+  },
   openGraph: {
     title: "Nirva Cafe & Restaurant - Best Family Restaurant & Party Hall in Meerut",    description: "Premium family-friendly cafe and fine dining restaurant in Meerut. 4.8★ rating with spacious party hall for celebrations. Reserve your table now!",    url: "https://nirvacafe.com",    siteName: "Nirva Cafe & Restaurant",    type: "website",    images: [
       {
-        url: "http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg",        alt: "Nirva Cafe - Elegant Interior"},
+        url: "http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg",        alt: "Nirva Cafe - Elegant Interior"
+      },
     ],
   },
   twitter: {
