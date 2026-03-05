@@ -55,7 +55,7 @@ export default function LandingPage() {
             { text: "Book a Table", href: "contact" },
           ]}
           buttonAnimation="slide-up"
-          imageSrc="http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg?_wi=1"
           imageAlt="Nirva Cafe - Elegant interior with warm lighting and cozy seating"
           mediaAnimation="blur-reveal"
           imagePosition="right"
@@ -73,7 +73,7 @@ export default function LandingPage() {
             { value: "4.8", title: "Star Rating" },
             { value: "190+", title: "Happy Customers" },
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg?_wi=2"
           imageAlt="Nirva Cafe - Beautiful interior showcasing elegant seating and ambiance"
           useInvertedBackground={false}
           tagAnimation="slide-up"
@@ -112,11 +112,11 @@ export default function LandingPage() {
         <ProductCardThree
           products={[
             {
-              id: "1",              name: "Birthday Parties",              price: "Starting $200",              imageSrc: "http://img.b2bpic.net/free-photo/wedding-reception_627829-11990.jpg",              imageAlt: "Birthday party setup"},
+              id: "1",              name: "Birthday Parties",              price: "Starting $200",              imageSrc: "http://img.b2bpic.net/free-photo/wedding-reception_627829-11990.jpg?_wi=1",              imageAlt: "Birthday party setup"},
             {
               id: "2",              name: "Anniversary Celebrations",              price: "Starting $150",              imageSrc: "http://img.b2bpic.net/free-photo/beautiful-christmas-interior-decoration_181624-32496.jpg",              imageAlt: "Anniversary celebration space"},
             {
-              id: "3",              name: "Family Gatherings",              price: "Starting $300",              imageSrc: "http://img.b2bpic.net/free-photo/wedding-reception_627829-11990.jpg",              imageAlt: "Family event setup"},
+              id: "3",              name: "Family Gatherings",              price: "Starting $300",              imageSrc: "http://img.b2bpic.net/free-photo/wedding-reception_627829-11990.jpg?_wi=2",              imageAlt: "Family event setup"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -137,22 +137,22 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "Priya Sharma",              role: "Frequent Visitor",              company: "Meerut",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              imageAlt: "Priya Sharma"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg?_wi=1",              imageAlt: "Priya Sharma"},
             {
               id: "2",              name: "Rajesh Kumar",              role: "Event Host",              company: "Meerut",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              imageAlt: "Rajesh Kumar"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg?_wi=2",              imageAlt: "Rajesh Kumar"},
             {
               id: "3",              name: "Anjali Verma",              role: "Food Enthusiast",              company: "Meerut",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              imageAlt: "Anjali Verma"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg?_wi=3",              imageAlt: "Anjali Verma"},
             {
               id: "4",              name: "Vikram Singh",              role: "Party Planner",              company: "Meerut",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              imageAlt: "Vikram Singh"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg?_wi=4",              imageAlt: "Vikram Singh"},
             {
               id: "5",              name: "Deepa Gupta",              role: "Regular Customer",              company: "Meerut",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              imageAlt: "Deepa Gupta"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg?_wi=5",              imageAlt: "Deepa Gupta"},
             {
               id: "6",              name: "Arjun Patel",              role: "Date Night Regular",              company: "Meerut",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              imageAlt: "Arjun Patel"},
+              imageSrc: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg?_wi=6",              imageAlt: "Arjun Patel"},
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -172,13 +172,13 @@ export default function LandingPage() {
         <BlogCardTwo
           blogs={[
             {
-              id: "1",              category: "Interior",              title: "Cafe Interior - Cozy Seating",              excerpt: "Experience the warm ambiance of our thoughtfully designed seating areas",              imageSrc: "http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg",              imageAlt: "Cafe interior",              authorName: "Nirva Team",              authorAvatar: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              date: "Latest"},
+              id: "1",              category: "Interior",              title: "Cafe Interior - Cozy Seating",              excerpt: "Experience the warm ambiance of our thoughtfully designed seating areas",              imageSrc: "http://img.b2bpic.net/free-photo/restaurant-interior_1127-3394.jpg?_wi=3",              imageAlt: "Cafe interior",              authorName: "Nirva Team",              authorAvatar: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              date: "Latest"},
             {
               id: "2",              category: "Food",              title: "Gourmet Food Plating",              excerpt: "Premium cuisine presentation and attention to culinary detail",              imageSrc: "http://img.b2bpic.net/free-photo/chick-kebab-served-with-cherries-green-salad_114579-1996.jpg",              imageAlt: "Food plating",              authorName: "Nirva Team",              authorAvatar: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              date: "Latest"},
             {
               id: "3",              category: "Beverages",              title: "Coffee & Beverage Service",              excerpt: "Specialty coffee and carefully curated beverage selection",              imageSrc: "http://img.b2bpic.net/free-photo/tasty-plain-cup-latte-wooden-table-coffee-shop-bokeh-lights-background_1268-20258.jpg",              imageAlt: "Coffee service",              authorName: "Nirva Team",              authorAvatar: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              date: "Latest"},
             {
-              id: "4",              category: "Events",              title: "Event & Party Setups",              excerpt: "Beautiful decorated spaces ready for your special celebrations",              imageSrc: "http://img.b2bpic.net/free-photo/wedding-reception_627829-11990.jpg",              imageAlt: "Event setup",              authorName: "Nirva Team",              authorAvatar: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              date: "Latest"},
+              id: "4",              category: "Events",              title: "Event & Party Setups",              excerpt: "Beautiful decorated spaces ready for your special celebrations",              imageSrc: "http://img.b2bpic.net/free-photo/wedding-reception_627829-11990.jpg?_wi=3",              imageAlt: "Event setup",              authorName: "Nirva Team",              authorAvatar: "http://img.b2bpic.net/free-photo/smiling-african-american-man-posing-library_74855-1619.jpg",              date: "Latest"},
           ]}
           animationType="slide-up"
           title="Gallery"
