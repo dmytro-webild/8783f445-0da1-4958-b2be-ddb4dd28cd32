@@ -127,7 +127,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           textboxLayout="default"
           useInvertedBackground={false}
-          buttons={[{ text: "Book Party Hall", href: "contact" }]}
+          buttons={[{ text: "Book Party Hall", onClick: () => {} }]}
           buttonAnimation="slide-up"
         />
       </div>
